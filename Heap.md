@@ -7,3 +7,5 @@
 `夫「甲」。夫「「頂」」。取二以施「取物」。施其。書之。`
 ## Pop the top
 `夫「甲」。夫「「彈出」」。取二以施「取物」。施其。`
+
+See more in [範例](https://github.com/NFLSCode/qijing/blob/master/%E7%AF%84%E4%BE%8B/%E5%A0%86.wy).
